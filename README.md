@@ -11,9 +11,9 @@ I have 13 years of total experience working with Big 4 and other tech companies.
 <strong>Data Engineering:</strong> Power BI, SQL, Python, Azure
 <strong>AI/ML:</strong> Python, LangChain, RAG, structured outputs (Pydantic)
 
-📫 Contact me:
-  <a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a> <br>
-  <a href="https://x.com/Anand_vrattamai">X/Twitter:</a>
+📫 Contact me:<br>
+  <p style="text-indent: 40px;"><a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a></p> <br>
+  <p style="text-indent: 40px;"><a href="https://x.com/Anand_vrattamai">X/Twitter:</a></p>
 
 <!--
 **AnandChoudhary30/anandchoudhary30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
