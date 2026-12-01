@@ -13,11 +13,10 @@ I have 13 years of total experience working with Big 4 and other tech companies.
 
 📫 Contact me:<br>
 <ul>
-  <li><a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a></li>
-  <li><a href="https://x.com/Anand_vrattamai">X/Twitter:</a></li>
+  <li><a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn</a></li>
+  <li><a href="https://x.com/Anand_vrattamai">X/Twitter</a></li>
 </ul>
-  <p style="text-indent: 40px;"><a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a></p> <br>
-  <p style="text-indent: 40px;"><a href="https://x.com/Anand_vrattamai">X/Twitter:</a></p>
+  
 
 <!--
 **AnandChoudhary30/anandchoudhary30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
