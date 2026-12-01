@@ -1,13 +1,13 @@
-## About Me
+# About Me
 Hi, I am Anand Choudhary. I was Data Engineer for 4 years and now call myself AI Engineer 🙂 I am currently working on building AI Agents using LangChain and LangGraph. I am building my repository <a href="https://github.com/AnandChoudhary30/LLM_Apps">LLM_Apps</a> as open source repository. This can be used for learning purpose and can be used in production.
 
 I have experience to work with great people from USA, UK and France. I was primarily working on Finance and Supply Chain domain building dashboards for end clients. 
 I am open to work on Freelance for Data Engineering and AI/ML based projects.
 
-# Experience
+## Experience
 I have 13 years of total experience working with Big 4 and other tech companies. I was mainly working at Data Analyst role in half of my career and recent experience was on Data Engineering.
 
-# Tech Stack
+## Tech Stack
 Data Engineering: Power BI, SQL, Python, Azure
 AI/ML: Python, LangChain, RAG, structured outputs (Pydantic)
 
