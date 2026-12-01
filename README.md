@@ -8,7 +8,7 @@ I am open to work on Freelance for Data Engineering and AI/ML based projects.
 I have 13 years of total experience working with Big 4 and other tech companies. I was mainly working at Data Analyst role in half of my career and recent experience was on Data Engineering.
 
 ## Tech Stack
-<strong>Data Engineering:</strong> Power BI, SQL, Python, Azure
+<strong>Data Engineering:</strong> Power BI, SQL, Python, Azure <br>
 <strong>AI/ML:</strong> Python, LangChain, RAG, structured outputs (Pydantic)
 
 📫 Contact me:<br>
