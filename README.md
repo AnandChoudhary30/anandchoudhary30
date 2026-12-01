@@ -12,7 +12,7 @@ I have 13 years of total experience working with Big 4 and other tech companies.
 <strong>AI/ML:</strong> Python, LangChain, RAG, structured outputs (Pydantic)
 
 📫 Contact me:
-  <a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a>
+  <a href="https://www.linkedin.com/in/anandchoudhary16/">LinkedIn:</a> </n>
   <a href="https://x.com/Anand_vrattamai">X/Twitter:</a>
 
 <!--
